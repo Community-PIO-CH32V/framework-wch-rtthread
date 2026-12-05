@@ -3039,6 +3039,550 @@
           "from": "EVT/EXAM/RT-Thread/rt-thread/rtthread/src/timer.c"
         }
       ]
+    },
+    "ch32h417": {
+      "package": "CH32H417EVT.ZIP",
+      "version": "V1.8",
+      "page": "https://www.wch.cn/downloads/CH32H417EVT_ZIP.html",
+      "page_en": "https://www.wch-ic.com/downloads/CH32H417EVT_ZIP.html",
+      "source": {
+        "kind": "openwch",
+        "repo": "https://github.com/openwch/ch32h417",
+        "commit": "44155a4b4dfda9e85cfd0b6b8dcddf95dd1c99b2"
+      },
+      "tag": "wch/ch32h417/V1.8",
+      "mirror": [
+        {
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread",
+          "to": "rtthread_ch32h417_v3f"
+        },
+        {
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/drivers",
+          "to": "rtthread_ch32h417_v3f/drivers"
+        },
+        {
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread",
+          "to": "rtthread_ch32h417_v5f"
+        },
+        {
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/drivers",
+          "to": "rtthread_ch32h417_v5f/drivers"
+        }
+      ],
+      "files": [
+        {
+          "path": "rtthread_ch32h417_v3f/board.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/board.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/board.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/board.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/drivers/include/drivers/pin.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/drivers/include/drivers/pin.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/drivers/include/drivers/serial.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/drivers/include/drivers/serial.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/drivers/include/ipc/completion.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/drivers/include/ipc/completion.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/drivers/include/ipc/dataqueue.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/drivers/include/ipc/dataqueue.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/drivers/include/ipc/pipe.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/drivers/include/ipc/pipe.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/drivers/include/ipc/poll.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/drivers/include/ipc/poll.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/drivers/include/ipc/ringbuffer.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/drivers/include/ipc/ringbuffer.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/drivers/include/ipc/waitqueue.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/drivers/include/ipc/waitqueue.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/drivers/include/ipc/workqueue.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/drivers/include/ipc/workqueue.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/drivers/include/rtdevice.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/drivers/include/rtdevice.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/drivers/misc/pin.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/drivers/misc/pin.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/drivers/serial/serial.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/drivers/serial/serial.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/finsh/cmd.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/finsh/cmd.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/finsh/finsh.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/finsh/finsh.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/finsh/finsh_api.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/finsh/finsh_api.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/finsh/msh.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/finsh/msh.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/finsh/msh.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/finsh/msh.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/finsh/msh_cmd.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/finsh/msh_cmd.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/finsh/msh_file.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/finsh/msh_file.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/finsh/shell.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/finsh/shell.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/finsh/shell.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/finsh/shell.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/components/finsh/symbol.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/components/finsh/symbol.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/drivers/drv_gpio.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/drivers/drv_gpio.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/drivers/drv_gpio.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/drivers/drv_gpio.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/drivers/drv_usart.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/drivers/drv_usart.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/drivers/drv_usart.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/drivers/drv_usart.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/libc/libc_dirent.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/libc/libc_dirent.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/libc/libc_errno.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/libc/libc_errno.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/libc/libc_fcntl.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/libc/libc_fcntl.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/libc/libc_fdset.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/libc/libc_fdset.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/libc/libc_ioctl.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/libc/libc_ioctl.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/libc/libc_signal.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/libc/libc_signal.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/libc/libc_stat.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/libc/libc_stat.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/rtdbg.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/rtdbg.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/rtdebug.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/rtdebug.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/rtdef.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/rtdef.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/rthw.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/rthw.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/rtlibc.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/rtlibc.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/rtm.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/rtm.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/rtservice.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/rtservice.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/include/rtthread.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/include/rtthread.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/libcpu/risc-v/common/context_gcc.S",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/libcpu/risc-v/common/context_gcc.S"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/libcpu/risc-v/common/cpuport.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/libcpu/risc-v/common/cpuport.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/libcpu/risc-v/common/cpuport.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/libcpu/risc-v/common/cpuport.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/libcpu/risc-v/common/interrupt_gcc.S",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/libcpu/risc-v/common/interrupt_gcc.S"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/rtconfig.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/rtconfig.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/clock.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/clock.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/components.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/components.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/cpu.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/cpu.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/device.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/device.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/idle.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/idle.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/ipc.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/ipc.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/irq.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/irq.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/kservice.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/kservice.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/mem.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/mem.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/memheap.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/memheap.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/mempool.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/mempool.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/object.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/object.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/scheduler.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/scheduler.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/slab.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/slab.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/thread.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/thread.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v3f/src/timer.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V3F/rtthread/src/timer.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/board.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/board.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/board.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/board.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/drivers/include/drivers/pin.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/drivers/include/drivers/pin.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/drivers/include/drivers/serial.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/drivers/include/drivers/serial.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/drivers/include/ipc/completion.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/drivers/include/ipc/completion.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/drivers/include/ipc/dataqueue.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/drivers/include/ipc/dataqueue.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/drivers/include/ipc/pipe.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/drivers/include/ipc/pipe.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/drivers/include/ipc/poll.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/drivers/include/ipc/poll.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/drivers/include/ipc/ringbuffer.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/drivers/include/ipc/ringbuffer.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/drivers/include/ipc/waitqueue.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/drivers/include/ipc/waitqueue.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/drivers/include/ipc/workqueue.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/drivers/include/ipc/workqueue.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/drivers/include/rtdevice.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/drivers/include/rtdevice.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/drivers/misc/pin.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/drivers/misc/pin.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/drivers/serial/serial.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/drivers/serial/serial.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/finsh/cmd.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/finsh/cmd.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/finsh/finsh.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/finsh/finsh.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/finsh/finsh_api.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/finsh/finsh_api.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/finsh/msh.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/finsh/msh.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/finsh/msh.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/finsh/msh.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/finsh/msh_cmd.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/finsh/msh_cmd.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/finsh/msh_file.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/finsh/msh_file.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/finsh/shell.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/finsh/shell.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/finsh/shell.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/finsh/shell.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/components/finsh/symbol.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/components/finsh/symbol.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/drivers/drv_gpio.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/drivers/drv_gpio.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/drivers/drv_gpio.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/drivers/drv_gpio.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/drivers/drv_usart.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/drivers/drv_usart.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/drivers/drv_usart.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/drivers/drv_usart.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/libc/libc_dirent.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/libc/libc_dirent.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/libc/libc_errno.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/libc/libc_errno.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/libc/libc_fcntl.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/libc/libc_fcntl.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/libc/libc_fdset.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/libc/libc_fdset.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/libc/libc_ioctl.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/libc/libc_ioctl.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/libc/libc_signal.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/libc/libc_signal.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/libc/libc_stat.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/libc/libc_stat.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/rtdbg.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/rtdbg.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/rtdebug.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/rtdebug.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/rtdef.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/rtdef.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/rthw.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/rthw.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/rtlibc.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/rtlibc.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/rtm.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/rtm.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/rtservice.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/rtservice.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/include/rtthread.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/include/rtthread.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/libcpu/risc-v/common/context_gcc.S",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/libcpu/risc-v/common/context_gcc.S"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/libcpu/risc-v/common/cpuport.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/libcpu/risc-v/common/cpuport.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/libcpu/risc-v/common/cpuport.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/libcpu/risc-v/common/cpuport.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/libcpu/risc-v/common/interrupt_gcc.S",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/libcpu/risc-v/common/interrupt_gcc.S"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/rtconfig.h",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/rtconfig.h"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/clock.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/clock.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/components.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/components.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/cpu.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/cpu.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/device.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/device.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/idle.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/idle.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/ipc.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/ipc.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/irq.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/irq.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/kservice.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/kservice.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/mem.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/mem.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/memheap.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/memheap.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/mempool.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/mempool.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/object.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/object.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/scheduler.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/scheduler.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/slab.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/slab.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/thread.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/thread.c"
+        },
+        {
+          "path": "rtthread_ch32h417_v5f/src/timer.c",
+          "from": "EVT/EXAM/CPU/OS/RT_Thread/RT_Thread/V5F/rtthread/src/timer.c"
+        }
+      ]
     }
   }
 }
