@@ -5,16 +5,33 @@ patches below. See `docs/MAINTAINING.md` for how this is kept up to date.
 
 | Series | WCH release | Package | Upstream commit | Mirrors | Files | Patches |
 |---|---|---|---|---|---|---|
-| ch32l10x | **V1.2** | CH32L103EVT.ZIP | openwch/ch32l103 `264ec45` | `RT-Thread/rt-thread/rtthread`<br>`RT-Thread/rt-thread/drivers` | 64 | 0 |
-| ch32v10x | **V2.1** | CH32V103EVT.ZIP | openwch/ch32v103 `0071c38` | `RT-Thread/rtthread`<br>`RT-Thread/drivers` | 64 | 0 |
+| ch32l10x | **V2.1** | CH32L103EVT.ZIP | openwch/ch32l103 `bcef80d` | `RT-Thread/rt-thread/rtthread`<br>`RT-Thread/rt-thread/drivers` | 75 | 0 |
+| ch32v10x | **V2.8** | CH32V103EVT.ZIP | openwch/ch32v103 `2c29cbd` | `RT-Thread/RT_Thread_Core/rtthread`<br>`RT-Thread/RT_Thread_Core/drivers` | 64 | 0 |
 | ch32v20x | **V2.5** | CH32V20xEVT.ZIP | openwch/ch32v20x `b375bbb` | `RT-Thread/rt-thread/rtthread`<br>`RT-Thread/rt-thread/drivers` | 64 | 0 |
 | ch32v30x | **V3.2** | CH32V307EVT.ZIP | openwch/ch32v307 `8b3699d` | `RT-Thread/rt-thread/rtthread`<br>`RT-Thread/rt-thread/drivers` | 64 | 0 |
-| ch32v4x7 | **V1.2** | CH32V407EVT.ZIP | openwch/ch32v407_ch32v467 `8d259fe` | `CPU/OS/rt-thread/rt-thread/rtthread`<br>`CPU/OS/rt-thread/rt-thread/drivers` | 64 | 1 |
-| ch32x035 | **V1.5** | CH32X035EVT.ZIP | openwch/ch32x035 `0f6d66e` | `RT-Thread/rt-thread/rtthread`<br>`RT-Thread/rt-thread/drivers` | 64 | 0 |
-| ch32x3x5 | **V1.1** | CH32X315EVT.ZIP | openwch/ch32x315 `1b288e0` | `CPU/OS/RT-Thread/rtthread`<br>`CPU/OS/RT-Thread/drivers` | 75 | 3 |
-| ch585 | **V1.6** | CH585EVT.ZIP | openwch/ch585 `3ce6015` | `RT-Thread/rt-thread`<br>`RT-Thread/Startup/Startup_CH585_RTThread.S` | 55 | 0 |
-| ch58x | **V1.6** | CH583EVT.ZIP | openwch/ch583 `182b128` | `RT-Thread/rt-thread`<br>`RT-Thread/Startup/startup_CH583.S` | 55 | 0 |
-| ch59x | **V1.6** | CH592EVT.ZIP | openwch/ch592 `83967eb` | `RT-Thread/rt-thread`<br>`RT-Thread/Startup/startup_CH592.S` | 55 | 0 |
+| ch32v4x7 | **V1.5** | CH32V407EVT.ZIP | openwch/ch32v407_ch32v467 `136144c` | `CPU/OS/rt-thread/rt-thread/rtthread`<br>`CPU/OS/rt-thread/rt-thread/drivers` | 75 | 1 |
+| ch32x035 | **V2.2** | CH32X035EVT.ZIP | openwch/ch32x035 `63c94c3` | `RT-Thread/rt-thread/rtthread`<br>`RT-Thread/rt-thread/drivers` | 64 | 0 |
+| ch32x3x5 | **V1.2** | CH32X315EVT.ZIP | openwch/ch32x315 `9870dc5` | `CPU/OS/RT-Thread/rtthread`<br>`CPU/OS/RT-Thread/drivers` | 75 | 3 |
+| ch585 | **V1.9** | CH585EVT.ZIP | openwch/ch585 `bd4cc37` | `RT-Thread/rt-thread`<br>`RT-Thread/Startup/Startup_CH585_RTThread.S` | 47 | 0 |
+| ch58x | **V2.4** | CH583EVT.ZIP | openwch/ch583 `bd508ad` | `RT-Thread/rt-thread`<br>`RT-Thread/Startup/startup_CH583.S` | 55 | 0 |
+| ch59x | **V1.9** | CH592EVT.ZIP | openwch/ch592 `d839fa1` | `RT-Thread/rt-thread`<br>`RT-Thread/Startup/Startup_CH592_RTThread.S` | 47 | 0 |
+| ch643 | **V2.2** | CH643EVT.ZIP | openwch/ch643 `6460fed` | `RT-Thread/rt-thread/rtthread`<br>`RT-Thread/rt-thread/drivers` | 64 | 0 |
+| ch32h417 | **V1.8** | CH32H417EVT.ZIP | openwch/ch32h417 `44155a4` | `CPU/OS/RT_Thread/RT_Thread/V3F/rtthread`<br>`CPU/OS/RT_Thread/RT_Thread/V3F/drivers`<br>`CPU/OS/RT_Thread/RT_Thread/V5F/rtthread`<br>`CPU/OS/RT_Thread/RT_Thread/V5F/drivers` | 128 | 0 |
+
+## Updates
+
+| Series | From | To | Notes |
+|---|---|---|---|
+| ch32l10x | V1.2 | V2.1 | RT-Thread 3.1.3 â†’ 5.0.0 |
+| ch32v10x | V2.1 | V2.8 | WCH moved the example to RT_Thread_Core |
+| ch32v4x7 | V1.2 | V1.5 | RT-Thread 3.1.3 â†’ 5.0.0 |
+| ch32x035 | V1.5 | V2.2 |  |
+| ch32x3x5 | V1.1 | V1.2 |  |
+| ch585 | V1.6 | V1.9 | RT-Thread 3.1.5 â†’ 4.1.1 |
+| ch58x | V1.6 | V2.4 |  |
+| ch59x | V1.6 | V1.9 | RT-Thread 3.1.5 â†’ 4.1.1 |
+| ch643 | â€“ | V2.2 | new |
+| ch32h417 | â€“ | V1.8 | new: one port per core, `_v3f` and `_v5f` |
 
 ## Our changes
 
