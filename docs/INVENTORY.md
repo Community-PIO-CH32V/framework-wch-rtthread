@@ -22,16 +22,16 @@ patches below. See `docs/MAINTAINING.md` for how this is kept up to date.
 
 | Series | From | To | Notes |
 |---|---|---|---|
-| ch32l10x | V1.2 | V2.1 | RT-Thread 3.1.3 â†’ 5.0.0 |
+| ch32l10x | V1.2 | V2.1 | RT-Thread 3.1.3 → 5.0.0 |
 | ch32v10x | V2.1 | V2.8 | WCH moved the example to RT_Thread_Core |
-| ch32v4x7 | V1.2 | V1.5 | RT-Thread 3.1.3 â†’ 5.0.0 |
+| ch32v4x7 | V1.2 | V1.5 | RT-Thread 3.1.3 → 5.0.0 |
 | ch32x035 | V1.5 | V2.2 |  |
 | ch32x3x5 | V1.1 | V1.2 |  |
-| ch585 | V1.6 | V1.9 | RT-Thread 3.1.5 â†’ 4.1.1 |
+| ch585 | V1.6 | V1.9 | RT-Thread 3.1.5 → 4.1.1 |
 | ch58x | V1.6 | V2.4 |  |
-| ch59x | V1.6 | V1.9 | RT-Thread 3.1.5 â†’ 4.1.1 |
-| ch643 | â€“ | V2.2 | new |
-| ch32h417 | â€“ | V1.8 | new: one port per core, `_v3f` and `_v5f` |
+| ch59x | V1.6 | V1.9 | RT-Thread 3.1.5 → 4.1.1 |
+| ch643 | – | V2.2 | new |
+| ch32h417 | – | V1.8 | new: one port per core, `_v3f` and `_v5f` |
 
 ## Our changes
 
