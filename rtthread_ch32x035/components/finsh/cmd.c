@@ -66,7 +66,6 @@ MSH_CMD_EXPORT(hello, say hello world);
 
 
 
-/* 复位命令 */
 long reboot(void)
 {
     NVIC_SystemReset();

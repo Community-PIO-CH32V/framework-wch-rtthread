@@ -12,10 +12,10 @@ code has these two lines commented out.
 Originally contributed by Zuyi Hu (commits 2a7b5fb, ac3264d).
 
 diff --git a/rtthread_ch32v4x7/libcpu/risc-v/common/interrupt_gcc.S b/rtthread_ch32v4x7/libcpu/risc-v/common/interrupt_gcc.S
-index daa788b..0b2a40f 100644
+index b5e77e5..4bfa342 100644
 --- a/rtthread_ch32v4x7/libcpu/risc-v/common/interrupt_gcc.S
 +++ b/rtthread_ch32v4x7/libcpu/risc-v/common/interrupt_gcc.S
-@@ -58,8 +58,8 @@ SW_Handler:
+@@ -86,8 +86,8 @@ SW_Handler:
      STORE t0,   2 * REGBYTES(sp)
  
  	/* Temporarily disable HPE  */

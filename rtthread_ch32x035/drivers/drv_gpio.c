@@ -71,8 +71,11 @@ static const struct pin_index pins[] =
     __CH32_PIN(13, B, 0),
     __CH32_PIN(14, B, 3),
     __CH32_PIN(15, B, 4),
+#if PB1_5==PB1
     __CH32_PIN(16, B, 1),
+#elif PB1_5==PB5
     __CH32_PIN(16, B, 5),
+#endif
     __CH32_PIN(17, B, 6),
     __CH32_PIN(18, B, 7),
     __CH32_PIN(19, B, 8),
@@ -319,7 +322,7 @@ int ch32_pin_read(rt_device_t dev, rt_base_t pin)
 void ch32_pin_mode(rt_device_t dev, rt_base_t pin, rt_base_t mode)
 {
     const struct pin_index *index;
-    GPIO_InitTypeDef GPIO_InitStruct;
+    GPIO_InitTypeDef GPIO_InitStruct = {0};
     index = get_pin(pin);
     if (index == RT_NULL)
     {
@@ -472,8 +475,8 @@ rt_err_t ch32_pin_irq_enable(struct rt_device *device, rt_base_t pin,
     const struct pin_irq_map *irqmap;
     rt_base_t level;
     rt_int32_t irqindex = -1;
-    GPIO_InitTypeDef GPIO_InitStruct;
-    EXTI_InitTypeDef EXTI_InitStructure;
+    GPIO_InitTypeDef GPIO_InitStruct = {0};
+    EXTI_InitTypeDef EXTI_InitStructure = {0};
 
     index = get_pin(pin);
     if (index == RT_NULL)
