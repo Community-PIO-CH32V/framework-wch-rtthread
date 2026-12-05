@@ -33,10 +33,9 @@ static uint32_t _SysTick_Config(rt_uint32_t ticks)
     SysTick->CTLR=0xF;
     return 0;
 }
-#warning "CHECKING IF FHEAP IS TO BE USED"
+
 #if defined(RT_USING_USER_MAIN) && defined(RT_USING_HEAP)
 #define RT_HEAP_SIZE (1024)
-#warning "YES HEAP IS USED"
 static uint32_t rt_heap[RT_HEAP_SIZE];     // heap default size: 4K(1024 * 4)
 RT_WEAK void *rt_heap_begin_get(void)
 {
