@@ -67,7 +67,7 @@ MSH_CMD_EXPORT(hello, say hello world);
 
 
 #if 1
-/* ∏¥Œª√¸¡Ó */
+/* Â§ç‰ΩçÂëΩ‰ª§ */
 long reboot(void)
 {
     NVIC_SystemReset();

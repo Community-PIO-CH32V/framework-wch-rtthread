@@ -30,7 +30,7 @@ volatile rt_uint32_t g_ticks=0;
 static uint32_t _SysTick_Config(rt_uint32_t ticks)
 {
     g_ticks=ticks;
-    PFIC->CFGR=0xFA050003;                   /* ¹Ø±ÕÓ²¼þÑ¹Õ»ºÍÇ¶Ì× */
+    PFIC->CFGR=0xFA050003;                   /* å…³é—­ç¡¬ä»¶åŽ‹æ ˆå’ŒåµŒå¥— */
     NVIC_SetPriority(SysTicK_IRQn,0xf0);
     NVIC_SetPriority(Software_IRQn,0xf0);
     SysTick->CTLR=0;

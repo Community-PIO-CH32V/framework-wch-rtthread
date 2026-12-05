@@ -50,7 +50,7 @@ static long clear(void)
 }
 MSH_CMD_EXPORT(clear, clear the terminal screen);
 
-/* ¸´Î»ÃüÁî */
+/* å¤ä½å‘½ä»¤ */
 static long reboot(void)
 {
     NVIC_SystemReset();
