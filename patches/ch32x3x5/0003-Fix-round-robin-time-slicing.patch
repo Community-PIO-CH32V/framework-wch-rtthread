@@ -1,0 +1,36 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Community-PIO-CH32V <noreply@github.com>
+Date: Sat, 5 Dec 2026 14:50:13 +0100
+Subject: [PATCH] Fix round-robin time slicing
+
+Backport of RT-Thread e78cfdf64b: clear the YIELD flag only after the
+yielding thread has been put back at the tail of the ready list.
+Otherwise a thread whose time slice ran out could be scheduled again
+before the other threads of the same priority.
+
+Originally contributed by Zuyi Hu (commit d58a4ff).
+
+diff --git a/rtthread_ch32x3x5/src/scheduler_up.c b/rtthread_ch32x3x5/src/scheduler_up.c
+index 9528f22..4745722 100644
+--- a/rtthread_ch32x3x5/src/scheduler_up.c
++++ b/rtthread_ch32x3x5/src/scheduler_up.c
+@@ -242,7 +242,6 @@ void rt_schedule(void)
+                 {
+                     need_insert_from_thread = 1;
+                 }
+-                rt_current_thread->stat &= ~RT_THREAD_STAT_YIELD_MASK;
+             }
+ 
+             if (to_thread != rt_current_thread)
+@@ -259,6 +258,11 @@ void rt_schedule(void)
+                     rt_schedule_insert_thread(from_thread);
+                 }
+ 
++                if ((from_thread->stat & RT_THREAD_STAT_YIELD_MASK) != 0)
++                {
++                    from_thread->stat &= ~RT_THREAD_STAT_YIELD_MASK;
++                }
++
+                 rt_schedule_remove_thread(to_thread);
+                 to_thread->stat = RT_THREAD_RUNNING | (to_thread->stat & ~RT_THREAD_STAT_MASK);
+ 

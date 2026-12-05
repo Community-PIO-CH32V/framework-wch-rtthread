@@ -1,0 +1,28 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Community-PIO-CH32V <noreply@github.com>
+Date: Sat, 5 Dec 2026 14:50:06 +0100
+Subject: [PATCH] Set hw_pop_off before a thread switch (hardware stack)
+
+With the hardware stack (HPE) enabled, mret pops the registers that the
+interrupt pushed. After a thread switch these are the previous thread's,
+so the new thread resumes with the wrong registers. Set hw_pop_off
+(CSR 0x804 bit 5) in SW_Handler so that mret does not pop them. WCH's
+code has these two lines commented out.
+
+Originally contributed by Zuyi Hu (commits 2a7b5fb, ac3264d).
+
+diff --git a/rtthread_ch32x3x5/libcpu/risc-v/common/interrupt_gcc.S b/rtthread_ch32x3x5/libcpu/risc-v/common/interrupt_gcc.S
+index daa788b..0b2a40f 100644
+--- a/rtthread_ch32x3x5/libcpu/risc-v/common/interrupt_gcc.S
++++ b/rtthread_ch32x3x5/libcpu/risc-v/common/interrupt_gcc.S
+@@ -58,8 +58,8 @@ SW_Handler:
+     STORE t0,   2 * REGBYTES(sp)
+ 
+ 	/* Temporarily disable HPE  */
+-//	li   t0,    0x20
+-//	csrs 0x804, t0
++	li   t0,    0x20
++	csrs 0x804, t0
+ 
+     STORE x1,   1 * REGBYTES(sp)
+     STORE x4,   4 * REGBYTES(sp)
