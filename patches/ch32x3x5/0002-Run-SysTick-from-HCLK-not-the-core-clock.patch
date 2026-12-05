@@ -1,0 +1,38 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Community-PIO-CH32V <noreply@github.com>
+Date: Sat, 5 Dec 2026 14:50:10 +0100
+Subject: [PATCH 2/3] Run SysTick from HCLK, not the core clock
+
+SysTick counts HCLK. At 480 MHz the core runs at twice HCLK, so ticks
+calculated from SystemCoreClock came out at half the rate. Use the SDK's
+HCLKClock.
+
+Originally contributed by Zuyi Hu (commit 204b334).
+
+diff --git a/rtthread_ch32x3x5/board.c b/rtthread_ch32x3x5/board.c
+index 447b76d..46c699c 100644
+--- a/rtthread_ch32x3x5/board.c
++++ b/rtthread_ch32x3x5/board.c
+@@ -18,10 +18,9 @@
+ #include <rtthread.h>
+ 
+ 
+-// Holds the system core clock, which is the system clock 
+-// frequency supplied to the SysTick timer and the processor 
+-// core clock.
+-extern uint32_t SystemCoreClock;
++// Holds the HCLK frequency, which clocks the SysTick timer.
++// It is half the core clock when the core runs at 480 MHz.
++extern uint32_t HCLKClock;
+ 
+ static uint32_t _SysTick_Config(rt_uint32_t ticks)
+ {
+@@ -74,7 +73,7 @@ rt_weak void *rt_heap_end_get(void)
+ void rt_hw_board_init()
+ {
+     /* System Tick Configuration */
+-    _SysTick_Config(SystemCoreClock / RT_TICK_PER_SECOND);
++    _SysTick_Config(HCLKClock / RT_TICK_PER_SECOND);
+ 
+ #if defined(RT_USING_USER_MAIN) && defined(RT_USING_HEAP)
+     rt_system_heap_init(rt_heap_begin_get(), rt_heap_end_get());
