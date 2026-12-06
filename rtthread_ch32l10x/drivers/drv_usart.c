@@ -289,66 +289,38 @@ static const struct rt_uart_ops ch32_uart_ops =
 };
 
 #ifdef BSP_USING_UART1
-#if defined (SOC_RISCV_SERIES_CH32L)
-void USART1_IRQHandler(void) __attribute__((interrupt()));
-#else
-void USART1_IRQHandler(void) __attribute__((interrupt("WCH-Interrupt-fast")));
-#endif
-void USART1_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(USART1_IRQHandler)
 {
-    GET_INT_SP();
     rt_interrupt_enter();
     uart_isr(&(uart_obj[UART1_INDEX].serial));
     rt_interrupt_leave();
-    FREE_INT_SP();
 }
 #endif
 
 #ifdef BSP_USING_UART2
-#if defined (SOC_RISCV_SERIES_CH32L)
-void USART2_IRQHandler(void) __attribute__((interrupt()));
-#else
-void USART2_IRQHandler(void) __attribute__((interrupt("WCH-Interrupt-fast")));
-#endif
-void USART2_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(USART2_IRQHandler)
 {
-    GET_INT_SP();
     rt_interrupt_enter();
     uart_isr(&(uart_obj[UART2_INDEX].serial));
     rt_interrupt_leave();
-    FREE_INT_SP();
 }
 #endif
 
 #ifdef BSP_USING_UART3
-#if defined (SOC_RISCV_SERIES_CH32L)
-void USART3_IRQHandler(void) __attribute__((interrupt()));
-#else
-void USART3_IRQHandler(void) __attribute__((interrupt("WCH-Interrupt-fast")));
-#endif
-void USART3_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(USART3_IRQHandler)
 {
-    GET_INT_SP();
     rt_interrupt_enter();
     uart_isr(&(uart_obj[UART3_INDEX].serial));
     rt_interrupt_leave();
-    FREE_INT_SP();
 }
 #endif
 
 #ifdef BSP_USING_UART4
-#if defined (SOC_RISCV_SERIES_CH32L)
-void USART4_IRQHandler(void) __attribute__((interrupt()));
-#else
-void USART4_IRQHandler(void) __attribute__((interrupt("WCH-Interrupt-fast")));
-#endif
-void USART4_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(USART4_IRQHandler)
 {
-    GET_INT_SP();
     rt_interrupt_enter();
     uart_isr(&(uart_obj[UART4_INDEX].serial));
     rt_interrupt_leave();
-    FREE_INT_SP();
 }
 #endif
 
