@@ -855,12 +855,9 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
 }
 
 
-void EXTI7_0_IRQHandler(void) __attribute__((interrupt()));
-void EXTI15_8_IRQHandler(void) __attribute__((interrupt()));
 
-void EXTI7_0_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(EXTI7_0_IRQHandler)
 {
-    GET_INT_SP();
     rt_interrupt_enter();
 
     if(EXTI_GetITStatus(EXTI_Line0)!=RESET)
@@ -905,12 +902,10 @@ void EXTI7_0_IRQHandler(void)
     }        
 
     rt_interrupt_leave();
-    FREE_INT_SP();
 }
 
-void EXTI15_8_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(EXTI15_8_IRQHandler)
 {
-     GET_INT_SP();
     rt_interrupt_enter();
 
     if(EXTI_GetITStatus(EXTI_Line8)!=RESET)
@@ -955,7 +950,6 @@ void EXTI15_8_IRQHandler(void)
     }        
 
     rt_interrupt_leave();
-    FREE_INT_SP();
 }
 
 

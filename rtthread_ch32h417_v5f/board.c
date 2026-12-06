@@ -68,16 +68,12 @@ void rt_hw_board_init()
 #endif
 }
 
-void SysTick1_Handler(void) __attribute__((interrupt()));
-void SysTick1_Handler(void)
+INT_STACK_IRQ_HANDLER(SysTick1_Handler)
 {
-    GET_INT_SP();
     /* enter interrupt */
     rt_interrupt_enter();
     SysTick0->ISR &=~(1<<1);
     rt_tick_increase();
     /* leave interrupt */
     rt_interrupt_leave();
-    FREE_INT_SP();
-
 }
