@@ -199,10 +199,8 @@ struct rt_serial_device serial1;
 
 
 
-void USART1_IRQHandler(void) __attribute__((interrupt()));
-void USART1_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(USART1_IRQHandler)
 {
-    GET_INT_SP();
     /* enter interrupt */
     rt_interrupt_enter();
 
@@ -210,8 +208,6 @@ void USART1_IRQHandler(void)
 
     /* leave interrupt */
     rt_interrupt_leave();
-
-    FREE_INT_SP();
 }
 #endif /* RT_USING_UART1 */
 

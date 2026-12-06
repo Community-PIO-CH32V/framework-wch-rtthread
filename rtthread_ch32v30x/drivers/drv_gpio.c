@@ -690,17 +690,9 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
 }
 
 
-void EXTI0_IRQHandler(void) __attribute__((interrupt("WCH-Interrupt-fast")));
-void EXTI1_IRQHandler(void) __attribute__((interrupt("WCH-Interrupt-fast")));
-void EXTI2_IRQHandler(void) __attribute__((interrupt("WCH-Interrupt-fast")));
-void EXTI3_IRQHandler(void) __attribute__((interrupt("WCH-Interrupt-fast")));
-void EXTI4_IRQHandler(void) __attribute__((interrupt("WCH-Interrupt-fast")));
-void EXTI9_5_IRQHandler(void) __attribute__((interrupt("WCH-Interrupt-fast")));
-void EXTI15_10_IRQHandler(void) __attribute__((interrupt("WCH-Interrupt-fast")));
 
-void EXTI0_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(EXTI0_IRQHandler)
 {
-    GET_INT_SP();
     rt_interrupt_enter();
 
     if(EXTI_GetITStatus(EXTI_Line0)!=RESET)
@@ -710,12 +702,10 @@ void EXTI0_IRQHandler(void)
     }
 
     rt_interrupt_leave();
-    FREE_INT_SP();
 }
 
-void EXTI1_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(EXTI1_IRQHandler)
 {
-    GET_INT_SP();
     rt_interrupt_enter();
     if(EXTI_GetITStatus(EXTI_Line1)!=RESET)
     {
@@ -723,12 +713,10 @@ void EXTI1_IRQHandler(void)
         EXTI_ClearITPendingBit(EXTI_Line1);
     }
     rt_interrupt_leave();
-    FREE_INT_SP();
 }
 
-void EXTI2_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(EXTI2_IRQHandler)
 {
-    GET_INT_SP();
     rt_interrupt_enter();
     if(EXTI_GetITStatus(EXTI_Line2)!=RESET)
     {
@@ -736,12 +724,10 @@ void EXTI2_IRQHandler(void)
         EXTI_ClearITPendingBit(EXTI_Line2);
     }
     rt_interrupt_leave();
-    FREE_INT_SP();
 }
 
-void EXTI3_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(EXTI3_IRQHandler)
 {
-    GET_INT_SP();
     rt_interrupt_enter();
     if(EXTI_GetITStatus(EXTI_Line3)!=RESET)
     {
@@ -749,12 +735,10 @@ void EXTI3_IRQHandler(void)
         EXTI_ClearITPendingBit(EXTI_Line3);
     }
     rt_interrupt_leave();
-    FREE_INT_SP();
 }
 
-void EXTI4_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(EXTI4_IRQHandler)
 {
-    GET_INT_SP();
     rt_interrupt_enter();
     if(EXTI_GetITStatus(EXTI_Line4)!=RESET)
     {
@@ -762,12 +746,10 @@ void EXTI4_IRQHandler(void)
         EXTI_ClearITPendingBit(EXTI_Line4);
     }
     rt_interrupt_leave();
-    FREE_INT_SP();
 }
 
-void EXTI9_5_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(EXTI9_5_IRQHandler)
 {
-    GET_INT_SP();
     rt_interrupt_enter();
     if( (EXTI_GetITStatus(EXTI_Line5)!=RESET)|| \
         (EXTI_GetITStatus(EXTI_Line6)!=RESET)|| \
@@ -783,12 +765,10 @@ void EXTI9_5_IRQHandler(void)
     EXTI_ClearITPendingBit(EXTI_Line5|EXTI_Line6|EXTI_Line7|EXTI_Line8|EXTI_Line9);
     }
     rt_interrupt_leave();
-    FREE_INT_SP();
 }
 
-void EXTI15_10_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(EXTI15_10_IRQHandler)
 {
-    GET_INT_SP();
     rt_interrupt_enter();
     if( (EXTI_GetITStatus(EXTI_Line10)!=RESET)|| \
         (EXTI_GetITStatus(EXTI_Line11)!=RESET)|| \
@@ -806,6 +786,5 @@ void EXTI15_10_IRQHandler(void)
     EXTI_ClearITPendingBit(EXTI_Line10|EXTI_Line11|EXTI_Line12|EXTI_Line13|EXTI_Line14|EXTI_Line15);
     }
     rt_interrupt_leave();
-    FREE_INT_SP();
 }
 #endif

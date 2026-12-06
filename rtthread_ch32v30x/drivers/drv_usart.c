@@ -198,18 +198,14 @@ struct rt_serial_device serial1;
 
 
 
-void USART1_IRQHandler(void) __attribute__((interrupt("WCH-Interrupt-fast")));
-void USART1_IRQHandler(void)
+INT_STACK_IRQ_HANDLER(USART1_IRQHandler)
 {
-    GET_INT_SP();
     /* enter interrupt */
     rt_interrupt_enter();
 //    printf("int_SP:%08x\n",__get_SP());
     uart_isr(&serial1);
     /* leave interrupt */
     rt_interrupt_leave();
-
-    FREE_INT_SP();
 }
 #endif /* RT_USING_UART1 */
 
