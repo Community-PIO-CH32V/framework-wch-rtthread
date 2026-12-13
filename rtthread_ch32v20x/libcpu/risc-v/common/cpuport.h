@@ -12,7 +12,11 @@
 #define CPUPORT_H__
 
 /* bytes of register width  */
-//#define ARCH_RISCV_FPU
+/* Save the FPU registers on a thread switch whenever the compiler targets the
+ * FPU (-march with "f": __riscv_flen), unless the project sets ARCH_RISCV_FPU. */
+#if defined(__riscv_flen) && !defined(ARCH_RISCV_FPU)
+#define ARCH_RISCV_FPU
+#endif
 #define ARCH_RISCV_FPU_S
 
 #ifdef ARCH_CPU_64BIT

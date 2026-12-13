@@ -1,0 +1,29 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Community-PIO-CH32V <noreply@github.com>
+Date: Sun, 13 Dec 2026 20:53:00 +0100
+Subject: [PATCH] Save the FPU registers when the compiler targets the FPU
+
+WCH's libcpu saves f0-f31 on a thread switch and in interrupts only with
+ARCH_RISCV_FPU, which cpuport.h leaves commented out. Built for the FPU
+(-march with "f", e.g. board_build.floating_point = hard), the threads then
+overwrite each other's floating-point registers: on a CH32V307 every result
+of three float threads was wrong. Define it from the compiler's
+__riscv_flen instead; a project can still define it itself.
+
+diff --git a/rtthread_ch32v4x7/libcpu/risc-v/common/cpuport.h b/rtthread_ch32v4x7/libcpu/risc-v/common/cpuport.h
+index 72205e5..881cdcc 100644
+--- a/rtthread_ch32v4x7/libcpu/risc-v/common/cpuport.h
++++ b/rtthread_ch32v4x7/libcpu/risc-v/common/cpuport.h
+@@ -12,7 +12,11 @@
+ #define CPUPORT_H__
+ 
+ /* bytes of register width  */
+-//#define ARCH_RISCV_FPU
++/* Save the FPU registers on a thread switch whenever the compiler targets the
++ * FPU (-march with "f": __riscv_flen), unless the project sets ARCH_RISCV_FPU. */
++#if defined(__riscv_flen) && !defined(ARCH_RISCV_FPU)
++#define ARCH_RISCV_FPU
++#endif
+ #define ARCH_RISCV_FPU_S
+ // #define ARCH_RISCV_RVV
+ 
